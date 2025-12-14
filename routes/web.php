@@ -7,7 +7,7 @@ use App\Http\Controllers\HomeController;
 Route::get('/', [HomeController::class, 'introduction'])->name('introduction');
 
 Route::get('/', function () {
-    return view('introduction');
+   // return view('introduction');
 });
 
 Route::middleware('auth')->group(function () {
