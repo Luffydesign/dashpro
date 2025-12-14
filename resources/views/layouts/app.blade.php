@@ -49,6 +49,8 @@
     <h4 class="text-center">STRAWHATS CAFE</h4>
     @auth
     <a href="{{ route('profile.edit') }}" class="{{ request()->routeIs('profile.*') ? 'active-link' : '' }}"><i class="fa-solid fa-user"></i>  Profile</a>
+    @else
+    <a href="{{ route('login') }}" class="{{ request()->routeIs('profile.*') ? 'active-link' : '' }}"><i class="fa-solid fa-user"></i>  Profile</a>
     @endauth
     <hr style="border-color: #555;">
 

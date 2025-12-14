@@ -4,11 +4,12 @@ use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 
-Route::get('/', [HomeController::class, 'introduction'])->name('introduction');
+Route::get('/introduction', [HomeController::class, 'introduction'])->name('introduction');
 
 Route::get('/', function () {
-   // return view('introduction');
+   return view('introduction');
 });
+
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
